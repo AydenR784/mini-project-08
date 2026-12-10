@@ -1,0 +1,188 @@
+body {
+  margin: 0;
+  padding: 36px 16px;
+  background-color: #f2f4f8;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.planner {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 28px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.page-header {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  margin-bottom: 0;
+  color: #666;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+#task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  background-color: #f7f8fa;
+  border: 1px solid #e1e4e9;
+  border-radius: 6px;
+}
+
+#task-form h2 {
+  margin-bottom: 4px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.form-options {
+  margin-top: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-options div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input[type="text"],
+input[type="date"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font: inherit;
+}
+
+input:focus {
+  outline: 2px solid #9bb9ed;
+}
+
+button {
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 4px;
+  background-color: #356ac3;
+  color: white;
+  cursor: pointer;
+}
+
+#task-form button {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+button:hover {
+  background-color: #28539c;
+}
+
+.task-section {
+  margin-top: 24px;
+}
+
+#progress-text {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+progress {
+  display: block;
+  width: 100%;
+  height: 16px;
+  accent-color: #356ac3;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.filter-button {
+  background-color: #e5e9f0;
+  color: #222;
+}
+
+.filter-button:hover,
+.filter-button.selected {
+  background-color: #356ac3;
+  color: white;
+}
+
+ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #f2f4f8;
+  border-radius: 4px;
+}
+
+.task-details {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.task-details span,
+.task-details small {
+  display: block;
+}
+
+.task-details small {
+  margin-top: 5px;
+  color: #666;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #666;
+}
+
+@media (max-width: 500px) {
+  .planner {
+    padding: 20px;
+  }
+
+  .form-options {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+}
